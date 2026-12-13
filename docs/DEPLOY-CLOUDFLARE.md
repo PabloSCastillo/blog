@@ -2,17 +2,8 @@
 
 El build genera HTML estático por página (`npm run build` → `dist/`). Cloudflare lo sirve desde su CDN; Supabase sigue siendo la base de datos y se consulta por HTTPS, así que no hay nada especial que configurar para que funcionen juntos.
 
-## 1. Subir el código a GitHub
-Cloudflare Pages despliega desde un repositorio. Crear un repo **privado** en GitHub y subir el proyecto. `.env.local` no se sube: está en `.gitignore`.
-
-```bash
-git init
-git add .
-git commit -m "Initial commit"
-git branch -M main
-git remote add origin git@github.com:<usuario>/blog_castle.git
-git push -u origin main
-```
+## 1. Código en GitHub ✅
+Ya está en `https://github.com/PabloSCastillo/blog` (rama `main`). `.env.local` no se sube: está en `.gitignore`. Cada `git push` a `main` dispara un deploy en Cloudflare una vez conectado.
 
 ## 2. Crear el proyecto en Cloudflare Pages
 Dashboard de Cloudflare → **Workers & Pages → Create → Pages → Connect to Git** → elegir el repo.

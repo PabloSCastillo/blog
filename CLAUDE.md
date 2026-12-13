@@ -75,6 +75,7 @@ Registro de decisiones ya tomadas. Respetarlas salvo que se decida explícitamen
 ### Stack y hosting
 - Vite + React 19 + React Router 7 + Tailwind 4. Contenido en Supabase (tabla `articles`, HTML generado por TipTap).
 - Hosting: **Cloudflare Pages** (plan gratuito). Guía en `docs/DEPLOY-CLOUDFLARE.md`.
+- Repositorio: `github.com/PabloSCastillo/blog` (público, rama `main`).
 
 ### Renderizado: SSG con hidratación
 - `npm run build` = build cliente → build SSR de `src/entry-server.tsx` → `scripts/prerender.mjs`, que genera un HTML por ruta pública (`index.html`, `posts.html`, `about.html`, `post/<slug>.html`, `404.html`), más `sitemap.xml` y `robots.txt`.
